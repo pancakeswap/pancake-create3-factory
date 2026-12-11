@@ -80,7 +80,6 @@ Below list the chains this contract has been deployed on:
 | ------------- | ------------- |
 | BSC           | 0x38Ab3f2CE00973A51d3A2A04d634C9bcbf20e4e1  |
 | Sepolia       | 0x38Ab3f2CE00973A51d3A2A04d634C9bcbf20e4e1  |
-| Polygon zkEVM | <wip - failed to get EIP-1559 fee>  |
 | zkSync Era    | 0x38ab3f2ce00973a51d3a2a04d634c9bcbf20e4e1  |
 | Arbitrum One  | 0x38Ab3f2CE00973A51d3A2A04d634C9bcbf20e4e1  |
 | Linea         | 0x38ab3f2ce00973a51d3a2a04d634c9bcbf20e4e1  |
@@ -98,7 +97,6 @@ Below list the chains this contract has been deployed on:
 | ------------- | ------------- |
 | BSC           | 0x38Ab3f2CE00973A51d3A2A04d634C9bcbf20e4e1  |
 | ETH           | 0x38Ab3f2CE00973A51d3A2A04d634C9bcbf20e4e1  |
-| Polygon zkEVM | 0x38Ab3f2CE00973A51d3A2A04d634C9bcbf20e4e1  |
 | zkSync Era    | 0x38ab3f2ce00973a51d3a2a04d634c9bcbf20e4e1  |
 | Arbitrum One  | 0x38Ab3f2CE00973A51d3A2A04d634C9bcbf20e4e1  |
 | Linea         | 0x38Ab3f2CE00973A51d3A2A04d634C9bcbf20e4e1  |
